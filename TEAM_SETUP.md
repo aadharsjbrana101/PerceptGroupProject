@@ -155,11 +155,92 @@ Then on GitHub:
 
 ---
 
-## 7. Quick Task Ideas for the Team
+## 7. Quick Task Ideas & Copy-Paste Commit Examples
 
-- **Aman (`amanmanshrestha710-star`):** Unit tests for `ReactionTestViewModel`, `MemoryChallengeViewModel`, `FocusFinderViewModel`, `PatternRecognitionViewModel`, and extra edge cases in `ExperimentEnginesTest.kt`.
-- **Sashank (`SASHANK1010`):** Unit tests for `HistoryViewModel` and `PerformanceViewModel`, edge cases in `PerceptRepositoryTest.kt`, and a `.github/workflows/android.yml` CI workflow running `testDebugUnitTest`.
-- **Prashna (`Prashna1`):** Add `.kotlin/` to `.gitignore`, extract hardcoded strings into `app/src/main/res/values/strings.xml`, add Compose/accessibility tests building on `ExampleInstrumentedTest.kt`, and update `README.md` with a Contributing section.
+After you finish editing the file(s) for a task, you can copy-paste the matching commands below (or paste just the commit message into Android Studio's **Commit** box):
+
+### Aman Man Shrestha (`amanmanshrestha710-star`)
+
+```bash
+# Start branch
+git checkout main && git pull origin main
+git checkout -b test/experiment-viewmodels
+
+# Commit 1
+git add app/src/test/java/com/example/percept/ReactionTestViewModelTest.kt
+git commit -m "Add ReactionTestViewModel unit tests for false starts and timing"
+
+# Commit 2
+git add app/src/test/java/com/example/percept/MemoryChallengeViewModelTest.kt
+git commit -m "Add MemoryChallengeViewModel unit tests for undo, clear, and rounds"
+
+# Commit 3
+git add app/src/test/java/com/example/percept/FocusAndPatternViewModelTest.kt
+git commit -m "Add unit tests for FocusFinder and PatternRecognition ViewModels"
+
+# Commit 4
+git add app/src/test/java/com/example/percept/ExperimentEnginesTest.kt
+git commit -m "Expand boundary-case coverage in ExperimentEnginesTest"
+
+# Push branch
+git push -u origin test/experiment-viewmodels
+```
+
+### Sashank Shilpakar (`SASHANK1010`)
+
+```bash
+# Start branch
+git checkout main && git pull origin main
+git checkout -b test/history-analytics-ci
+
+# Commit 1
+git add app/src/test/java/com/example/percept/HistoryViewModelTest.kt
+git commit -m "Add HistoryViewModel unit tests for filtering, sorting, and deletion"
+
+# Commit 2
+git add app/src/test/java/com/example/percept/PerformanceViewModelTest.kt
+git commit -m "Add PerformanceViewModel unit tests for ranges, streaks, and bests"
+
+# Commit 3
+git add app/src/test/java/com/example/percept/PerceptRepositoryTest.kt
+git commit -m "Add repository edge-case tests for empty storage and auth errors"
+
+# Commit 4
+git add .github/workflows/android.yml
+git commit -m "Add GitHub Actions CI workflow to run debug unit tests on PRs"
+
+# Push branch
+git push -u origin test/history-analytics-ci
+```
+
+### Prashna Poudel (`Prashna1`)
+
+```bash
+# Start branch
+git checkout main && git pull origin main
+git checkout -b chore/ui-strings-hygiene
+
+# Commit 1
+git add .gitignore
+git commit -m "Ignore .kotlin cache directory in git status"
+
+# Commit 2
+git add app/src/main/res/values/strings.xml app/src/main/java/com/example/percept/ui/screens/
+git commit -m "Extract hardcoded auth and experiment labels into strings.xml"
+
+# Commit 3
+git add app/src/androidTest/java/com/example/percept/ExampleInstrumentedTest.kt
+git commit -m "Add Compose accessibility and UI smoke checks"
+
+# Commit 4
+git add README.md
+git commit -m "Link TEAM_SETUP.md and PDF guide from README Contributing section"
+
+# Push branch
+git push -u origin chore/ui-strings-hygiene
+```
+
+> **Tip:** Commit messages should clearly describe *what* changed and *why* — e.g. `"Fix streak reset when user skips a day"` instead of `"update"` or `"fix"`.
 
 ---
 
