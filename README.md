@@ -62,3 +62,8 @@ The app currently runs **100% offline** with local persistence. To connect your 
 ```powershell
 .\gradlew.bat testDebugUnitTest assembleDebug
 ```
+
+## Team Workflow & Documentation
+- [TEAM_SETUP.md](TEAM_SETUP.md) — Git setup, Android Studio instructions, collaborator emails, and per-member task ideas
+- [Percept_GitHub_Android_Studio_Guide.pdf](Percept_GitHub_Android_Studio_Guide.pdf) — Beginner-friendly PDF guide
+- [docs/CONSULTATION_LOG.md](docs/CONSULTATION_LOG.md) — Weekly consultation notes, contributions, and repository reconciliation notes
