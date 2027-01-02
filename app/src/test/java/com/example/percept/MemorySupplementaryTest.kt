@@ -90,4 +90,10 @@ class MemorySupplementaryTest {
         assertTrue(a.stepDurationMs > b.stepDurationMs)
     }
 
+    @Test
+    fun partialScore() {
+        val r = MemoryChallengeGenerator.buildResult(listOf(MemoryRoundOutcome(1, 2, 4, false)), ExperimentDifficulty.EASY, 4.0)
+        assertEquals(50.0, r.accuracyPercent, 0.01)
+    }
+
 }
