@@ -43,4 +43,11 @@ class MemorySupplementaryTest {
         assertEquals(0, r.correctCount)
     }
 
+    @Test
+    fun emptySequences() {
+        val r = MemoryChallengeGenerator.evaluateRound(1, emptyList(), emptyList())
+        assertTrue(r.exactMatch)
+        assertEquals(0, r.totalCount)
+    }
+
 }
