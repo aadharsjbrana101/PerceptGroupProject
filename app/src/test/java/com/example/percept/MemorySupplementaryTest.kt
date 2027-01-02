@@ -15,4 +15,11 @@ class MemorySupplementaryTest {
         assertEquals(2, r.correctCount)
     }
 
+    @Test
+    fun reorderedRecall() {
+        val r = MemoryChallengeGenerator.evaluateRound(1, listOf(0, 2), listOf(2, 0))
+        assertFalse(r.exactMatch)
+        assertEquals(0, r.correctCount)
+    }
+
 }
