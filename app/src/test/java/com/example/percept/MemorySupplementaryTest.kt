@@ -29,4 +29,11 @@ class MemorySupplementaryTest {
         assertEquals(3, r.totalCount)
     }
 
+    @Test
+    fun extraResponse() {
+        val r = MemoryChallengeGenerator.evaluateRound(1, listOf(1), listOf(1, 2))
+        assertFalse(r.exactMatch)
+        assertEquals(1, r.correctCount)
+    }
+
 }
