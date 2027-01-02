@@ -1,0 +1,18 @@
+package com.example.percept
+
+import com.example.percept.domain.MemoryChallengeGenerator
+import com.example.percept.domain.MemoryRoundOutcome
+import com.example.percept.model.ExperimentDifficulty
+import org.junit.Assert.*
+import org.junit.Test
+import kotlin.random.Random
+
+class MemorySupplementaryTest {
+    @Test
+    fun exactRecall() {
+        val r = MemoryChallengeGenerator.evaluateRound(1, listOf(0, 2), listOf(0, 2))
+        assertTrue(r.exactMatch)
+        assertEquals(2, r.correctCount)
+    }
+
+}
