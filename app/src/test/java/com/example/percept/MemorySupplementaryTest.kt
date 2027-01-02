@@ -69,4 +69,10 @@ class MemorySupplementaryTest {
         assertTrue(r.sequence.all { it in 0 until 16 })
     }
 
+    @Test
+    fun uniqueTiles() {
+        val r = MemoryChallengeGenerator.generateRound(3, ExperimentDifficulty.HARD, Random(22))
+        assertEquals(r.sequence.size, r.sequence.distinct().size)
+    }
+
 }
