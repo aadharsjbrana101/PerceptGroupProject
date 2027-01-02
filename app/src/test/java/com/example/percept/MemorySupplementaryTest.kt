@@ -83,4 +83,11 @@ class MemorySupplementaryTest {
         assertEquals(4, b.gridSize)
     }
 
+    @Test
+    fun stepDurationByDifficulty() {
+        val a = MemoryChallengeGenerator.generateRound(1, ExperimentDifficulty.EASY, Random(1))
+        val b = MemoryChallengeGenerator.generateRound(1, ExperimentDifficulty.HARD, Random(1))
+        assertTrue(a.stepDurationMs > b.stepDurationMs)
+    }
+
 }
