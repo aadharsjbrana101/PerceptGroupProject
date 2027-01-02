@@ -55,4 +55,11 @@ class MemorySupplementaryTest {
         assertEquals(3, MemoryChallengeGenerator.evaluateRound(3, listOf(2), listOf(2)).roundNumber)
     }
 
+    @Test
+    fun easyGridBounds() {
+        val r = MemoryChallengeGenerator.generateRound(1, ExperimentDifficulty.EASY, Random(21))
+        assertEquals(3, r.gridSize)
+        assertTrue(r.sequence.all { it in 0 until 9 })
+    }
+
 }
