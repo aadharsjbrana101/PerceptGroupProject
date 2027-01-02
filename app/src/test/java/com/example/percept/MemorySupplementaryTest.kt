@@ -50,4 +50,9 @@ class MemorySupplementaryTest {
         assertEquals(0, r.totalCount)
     }
 
+    @Test
+    fun roundNumberPreserved() {
+        assertEquals(3, MemoryChallengeGenerator.evaluateRound(3, listOf(2), listOf(2)).roundNumber)
+    }
+
 }
