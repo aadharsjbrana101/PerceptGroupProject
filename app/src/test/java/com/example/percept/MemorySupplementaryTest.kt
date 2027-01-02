@@ -62,4 +62,11 @@ class MemorySupplementaryTest {
         assertTrue(r.sequence.all { it in 0 until 9 })
     }
 
+    @Test
+    fun hardGridBounds() {
+        val r = MemoryChallengeGenerator.generateRound(1, ExperimentDifficulty.HARD, Random(21))
+        assertEquals(4, r.gridSize)
+        assertTrue(r.sequence.all { it in 0 until 16 })
+    }
+
 }
