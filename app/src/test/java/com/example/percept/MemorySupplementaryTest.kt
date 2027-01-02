@@ -96,4 +96,12 @@ class MemorySupplementaryTest {
         assertEquals(50.0, r.accuracyPercent, 0.01)
     }
 
+    @Test
+    fun difficultyBonus() {
+        val o = listOf(MemoryRoundOutcome(1, 2, 4, false))
+        val a = MemoryChallengeGenerator.buildResult(o, ExperimentDifficulty.EASY, 4.0)
+        val b = MemoryChallengeGenerator.buildResult(o, ExperimentDifficulty.HARD, 4.0)
+        assertEquals(120, b.score - a.score)
+    }
+
 }
