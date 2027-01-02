@@ -104,4 +104,11 @@ class MemorySupplementaryTest {
         assertEquals(120, b.score - a.score)
     }
 
+    @Test
+    fun roundBreakdown() {
+        val r = MemoryChallengeGenerator.buildResult(listOf(MemoryRoundOutcome(2, 3, 3, true)), ExperimentDifficulty.EASY, 2.0)
+        assertEquals("Round 2", r.trialBreakdown.single().label)
+        assertTrue(r.trialBreakdown.single().isBest)
+    }
+
 }
