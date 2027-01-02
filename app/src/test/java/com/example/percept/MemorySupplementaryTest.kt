@@ -75,4 +75,12 @@ class MemorySupplementaryTest {
         assertEquals(r.sequence.size, r.sequence.distinct().size)
     }
 
+    @Test
+    fun standardGridProgression() {
+        val a = MemoryChallengeGenerator.generateRound(1, ExperimentDifficulty.STANDARD, Random(1))
+        val b = MemoryChallengeGenerator.generateRound(3, ExperimentDifficulty.STANDARD, Random(1))
+        assertEquals(3, a.gridSize)
+        assertEquals(4, b.gridSize)
+    }
+
 }
